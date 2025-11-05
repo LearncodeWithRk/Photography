@@ -59,7 +59,7 @@ export default function StyleGuidePage() {
             AI Style Guide
             </h1>
             <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
-            Upload a new photo to get category suggestions based on your existing portfolio&apos;s style.
+            Upload a new photo to get category suggestions based on your existing portfolio's style.
             </p>
         </div>
     </section>

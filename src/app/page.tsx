@@ -106,7 +106,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="portfolio" className="bg-muted">
+      <section id="portfolio" className="bg-[#242428]">
         <div className="container px-4 md:px-6 space-y-8">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Our Work</h2>

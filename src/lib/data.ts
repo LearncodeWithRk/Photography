@@ -15,7 +15,6 @@ export const navLinks: NavLink[] = [
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
   { href: '/faq', label: 'FAQs' },
-  { href: '/admin/style-guide', label: 'Admin'},
 ];
 
 export const portfolio: PortfolioImage[] = [

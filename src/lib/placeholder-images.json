@@ -1,3 +1,160 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A beautiful wedding photo of a couple smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1591604466107-ec97de577aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWRkaW5nJTIwY291cGxlfGVufDB8fHx8MTc2MjI2MTUwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding couple"
+    },
+    {
+      "id": "about",
+      "description": "Portrait of the photographer.",
+      "imageUrl": "https://images.unsplash.com/photo-1713375866995-0faf55aac279?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwaG90b2dyYXBoZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIyOTc4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer portrait"
+    },
+    {
+      "id": "portfolio-wedding1",
+      "description": "Wedding ceremony moment.",
+      "imageUrl": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwY2VyZW1vbnl8ZW58MHx8fHwxNzYyMjY0Nzk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding ceremony"
+    },
+    {
+      "id": "portfolio-wedding2",
+      "description": "Bride and groom portrait.",
+      "imageUrl": "https://images.unsplash.com/photo-1591604466107-ec97de577aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxicmlkZSUyMGdyb29tfGVufDB8fHx8MTc2MjI4NjcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bride groom"
+    },
+    {
+      "id": "portfolio-wedding3",
+      "description": "Candid wedding reception photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWRkaW5nJTIwcmVjZXB0aW9ufGVufDB8fHx8MTc2MjI0NjkzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding reception"
+    },
+    {
+      "id": "portfolio-wedding4",
+      "description": "Wedding details shot.",
+      "imageUrl": "https://images.unsplash.com/photo-1655048955753-04b75e7622ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwZGV0YWlsc3xlbnwwfHx8fDE3NjIzNDA2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding details"
+    },
+    {
+      "id": "portfolio-engagement1",
+      "description": "Couple in an outdoor engagement shoot.",
+      "imageUrl": "https://images.unsplash.com/photo-1729075538818-dd858be635dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbmdhZ2VtZW50JTIwb3V0ZG9vcnN8ZW58MHx8fHwxNzYyMzQwNjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engagement outdoors"
+    },
+    {
+      "id": "portfolio-engagement2",
+      "description": "Intimate studio engagement photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1608145525515-d4aff63b8ebf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbmdhZ2VtZW50JTIwc3R1ZGlvfGVufDB8fHx8MTc2MjM0MDY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engagement studio"
+    },
+    {
+      "id": "portfolio-engagement3",
+      "description": "Couple laughing during engagement session.",
+      "imageUrl": "https://images.unsplash.com/photo-1658833211647-54162a24b17e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5nYWdlbWVudCUyMGNvdXBsZXxlbnwwfHx8fDE3NjIzNDA2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engagement couple"
+    },
+    {
+      "id": "portfolio-engagement4",
+      "description": "Engagement ring detail shot.",
+      "imageUrl": "https://images.unsplash.com/photo-1639078007551-b14a57d62c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5nYWdlbWVudCUyMHJpbmd8ZW58MHx8fHwxNzYyMzM1NDU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engagement ring"
+    },
+    {
+      "id": "portfolio-event1",
+      "description": "Corporate event speaker on stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1561489396-888724a1543d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3Jwb3JhdGUlMjBldmVudHxlbnwwfHx8fDE3NjIzMDgxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate event"
+    },
+    {
+      "id": "portfolio-event2",
+      "description": "Birthday party celebration.",
+      "imageUrl": "https://images.unsplash.com/photo-1631857455684-a54a2f03665f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaXJ0aGRheSUyMHBhcnR5fGVufDB8fHx8MTc2MjMwODE5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "birthday party"
+    },
+    {
+      "id": "portfolio-event3",
+      "description": "Baby shower decorations.",
+      "imageUrl": "https://images.unsplash.com/photo-1594300907312-c6603f83b2c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWJ5JTIwc2hvd2VyfGVufDB8fHx8MTc2MjI0NzgwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby shower"
+    },
+    {
+      "id": "portfolio-event4",
+      "description": "Guests mingling at a party.",
+      "imageUrl": "https://images.unsplash.com/photo-1721679513073-3366a621c47d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxldmVudCUyMGd1ZXN0c3xlbnwwfHx8fDE3NjIzNDA2OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event guests"
+    },
+    {
+      "id": "portfolio-destination1",
+      "description": "Wedding on a beach in Hawaii.",
+      "imageUrl": "https://images.unsplash.com/photo-1726508684402-ee6029833696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXN0aW5hdGlvbiUyMHdlZGRpbmd8ZW58MHx8fHwxNzYyMzQwNzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "destination wedding"
+    },
+    {
+      "id": "portfolio-destination2",
+      "description": "Couple in front of Eiffel Tower.",
+      "imageUrl": "https://images.unsplash.com/photo-1700157175420-9050611c4ac6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYXJpcyUyMHdlZGRpbmd8ZW58MHx8fHwxNzYyMzQwNzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paris wedding"
+    },
+    {
+      "id": "portfolio-destination3",
+      "description": "Italian villa wedding venue.",
+      "imageUrl": "https://images.unsplash.com/photo-1750891889946-4b4ce58b961c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpdGFseSUyMHdlZGRpbmd8ZW58MHx8fHwxNzYyMzQwNjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italy wedding"
+    },
+    {
+      "id": "portfolio-destination4",
+      "description": "Ceremony in the mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1607047795460-9521dfad2269?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3VudGFpbiUyMHdlZGRpbmd8ZW58MHx8fHwxNzYyMzQwNzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain wedding"
+    },
+    {
+      "id": "testimonial1",
+      "description": "Photo of Sarah & John.",
+      "imageUrl": "https://images.unsplash.com/photo-1491582990992-68ec88e070a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYXBweSUyMGNvdXBsZXxlbnwwfHx8fDE3NjIyMzQxMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy couple"
+    },
+    {
+      "id": "testimonial2",
+      "description": "Photo of Emily R.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYyMzMxNzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "testimonial3",
+      "description": "Photo of Mike & Lisa.",
+      "imageUrl": "https://images.unsplash.com/photo-1617974053010-9bc2969ea596?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3VwbGUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzNDA3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple portrait"
+    },
+    {
+      "id": "blog1",
+      "description": "Image for choosing a wedding photographer blog post.",
+      "imageUrl": "https://images.unsplash.com/photo-1594783761623-a910ffddede4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYW1lcmElMjBsZW5zfGVufDB8fHx8MTc2MjMwNTg4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera lens"
+    },
+    {
+      "id": "blog2",
+      "description": "Image for wedding photography trends blog post.",
+      "imageUrl": "https://images.unsplash.com/photo-1710587385302-38ad6020c83d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwc3R5bGV8ZW58MHx8fHwxNzYyMzQwNjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding style"
+    },
+    {
+      "id": "blog3",
+      "description": "Image for wedding timeline blog post.",
+      "imageUrl": "https://images.unsplash.com/photo-1596352536485-85b79a7ea8e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWRkaW5nJTIwdGltZWxpbmV8ZW58MHx8fHwxNzYyMzQwNjk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding timeline"
+    },
+    {
+      "id": "blog4",
+      "description": "Image for engagement photo locations blog post.",
+      "imageUrl": "https://images.unsplash.com/photo-1761860630191-42a23635970a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzY2VuaWMlMjBsb2NhdGlvbnxlbnwwfHx8fDE3NjIzNDA3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scenic location"
+    },
+    {
+      "id": "blog5",
+      "description": "Image for making the most of wedding photos blog post.",
+      "imageUrl": "https://images.unsplash.com/photo-1627353802168-e8e8a81e51f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwaG90byUyMGFsYnVtfGVufDB8fHx8MTc2MjI5MTE5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photo album"
+    }
+  ]
 }

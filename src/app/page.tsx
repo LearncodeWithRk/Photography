@@ -166,11 +166,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="testimonials" className="bg-[#F0F8FF] text-foreground">
+      <section id="testimonials" className="bg-[#242428] text-white">
         <div className="container px-4 md:px-6 space-y-8">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">What Our Clients Say</h2>
-            <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed">
+            <p className="mx-auto max-w-[700px] text-gray-400 md:text-xl/relaxed">
               We love making our clients happy with our photography and service!
             </p>
           </div>
@@ -178,7 +178,7 @@ export default function Home() {
             {testimonials.map((testimonial) => {
               const avatar = placeholderImages.find(p => p.id === testimonial.avatarId);
               return (
-                <Card key={testimonial.name} className="bg-background border-border/50">
+                <Card key={testimonial.name} className="bg-zinc-800/50 border-zinc-700/50 text-white">
                   <CardContent className="p-6">
                     <blockquote className="text-lg italic leading-relaxed">&quot;{testimonial.quote}&quot;</blockquote>
                   </CardContent>
@@ -189,7 +189,7 @@ export default function Home() {
                     </Avatar>
                     <div>
                       <div className="font-semibold">{testimonial.name}</div>
-                      <div className="text-sm text-muted-foreground">{testimonial.event}</div>
+                      <div className="text-sm text-gray-400">{testimonial.event}</div>
                     </div>
                   </CardFooter>
                 </Card>

@@ -166,44 +166,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="testimonials" className="bg-[#18181b] text-white">
-        <div className="container px-4 md:px-6 space-y-8">
-          <div className="text-center">
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">What Our Clients Say</h2>
-            <p className="mx-auto max-w-[700px] text-gray-400 md:text-xl/relaxed">
-              We love making our clients happy with our photography and service!
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-2">
-            {testimonials.map((testimonial) => {
-              const avatar = placeholderImages.find(p => p.id === testimonial.avatarId);
-              return (
-                <Card key={testimonial.name} className="bg-zinc-800/50 border-zinc-700/50 text-white">
-                  <CardContent className="p-6">
-                    <blockquote className="text-lg italic leading-relaxed">&quot;{testimonial.quote}&quot;</blockquote>
-                  </CardContent>
-                  <CardFooter className="flex items-center gap-4 p-6 pt-0">
-                    <Avatar>
-                      <AvatarImage src={avatar?.imageUrl} alt={testimonial.name} data-ai-hint={avatar?.imageHint} />
-                      <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                    </Avatar>
-                    <div>
-                      <div className="font-semibold">{testimonial.name}</div>
-                      <div className="text-sm text-gray-400">{testimonial.event}</div>
-                    </div>
-                  </CardFooter>
-                </Card>
-              );
-            })}
-          </div>
-          <div className="text-center">
-             <Button asChild variant="accent">
-                <Link href="/testimonials">Read More Testimonials</Link>
-              </Button>
-          </div>
-        </div>
-      </section>
-
       <section id="cta" className="container px-4 md:px-6 text-center">
         <div className="bg-card text-card-foreground rounded-lg p-8 md:p-12 space-y-4 border">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Let&apos;s Create Your Perfect Story Together</h2>

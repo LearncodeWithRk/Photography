@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Mail, Phone, Instagram, Facebook, MapPin } from 'lucide-react';
 import { ContactForm } from '@/components/contact-form';
+import Image from 'next/image';
+import { placeholderImages } from '@/lib/data';
 
 export const metadata = {
   title: 'Contact | Moment Lens',
@@ -24,14 +26,25 @@ const PinterestIcon = (props: React.SVGProps<SVGSVGElement>) => (
   );
 
 export default function ContactPage() {
+  const heroImage = placeholderImages.find(p => p.id === 'portfolio-destination2');
   return (
     <>
-      <section className="bg-muted">
-        <div className="container px-4 md:px-6 py-12 text-center">
+      <section className="relative h-[50vh] bg-background text-foreground flex items-center justify-center">
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                data-ai-hint={heroImage.imageHint}
+                fill
+                className="object-cover object-center"
+            />
+        )}
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="relative z-10 text-center text-white space-y-4 container">
           <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
             Get In Touch
           </h1>
-          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
+          <p className="mx-auto max-w-[700px] text-lg md:text-xl">
             We’d love to hear from you and discuss how we can help capture your special day!
           </p>
         </div>

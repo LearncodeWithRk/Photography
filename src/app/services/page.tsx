@@ -1,31 +1,11 @@
+"use client";
+
 import Image from 'next/image';
 import { placeholderImages, services } from '@/lib/data';
 import { CheckCircle, Aperture, Camera, Film, Image as ImageIcon, Mountain, Video } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-
-export const metadata = {
-    title: 'Services | Moment Lens',
-    description: 'Explore the professional photography services offered by Moment Lens.',
-};
-
-const expertiseList = [
-    'Take a look at our round up of the best shows',
-    'It has survived not only five centuries',
-    'Lorem Ipsum has been the industry standard dummy text',
-    'At vero eos et accusamus et iusto odio dignissimos',
-];
-
-const iconMap: { [key: string]: React.ElementType } = {
-    aperture: Aperture,
-    camera: Camera,
-    image: ImageIcon,
-    mountain: Mountain,
-    video: Video,
-    film: Film,
-};
-
 
 export default function ServicesPage() {
     const expertImage = placeholderImages.find(p => p.id === 'expert-photographer');
@@ -41,12 +21,12 @@ export default function ServicesPage() {
                             </h1>
                             <p className="text-muted-foreground">
                                 There are many variations of passages of Lorem Ipsum available, but the majority have suffered
-                                alteration in some form, by injected humour, or randomised words which don&apos;t look even slightly
+                                alteration in some form, by injected humour, or randomised words which don't look even slightly
                                 believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn&apos;t
                                 anything embarrassing hidden in the middle of text.
                             </p>
                             <ul className="space-y-3">
-                                {expertiseList.map((item, index) => (
+                                {['Take a look at our round up of the best shows', 'It has survived not only five centuries', 'Lorem Ipsum has been the industry standard dummy text', 'At vero eos et accusamus et iusto odio dignissimos'].map((item, index) => (
                                     <li key={index} className="flex items-center gap-3">
                                         <CheckCircle className="w-5 h-5 text-accent" />
                                         <span>{item}</span>
@@ -90,7 +70,14 @@ export default function ServicesPage() {
                     </div>
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {services.map((service, index) => {
-                            const Icon = iconMap[service.icon];
+                            const Icon = {
+                                aperture: Aperture,
+                                camera: Camera,
+                                image: ImageIcon,
+                                mountain: Mountain,
+                                video: Video,
+                                film: Film,
+                            }[service.icon] || Aperture;
                             return (
                                 <Card key={index} className="bg-card text-card-foreground p-6 text-left relative overflow-hidden group">
                                      <div className="absolute bottom-0 right-0 w-24 h-24 bg-accent/10 rounded-tl-full transition-transform duration-500 transform group-hover:scale-[8]"></div>

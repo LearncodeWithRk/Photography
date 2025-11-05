@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from 'next/image';
@@ -9,9 +10,31 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function ServicesPage() {
     const expertImage = placeholderImages.find(p => p.id === 'expert-photographer');
+    const heroImage = placeholderImages.find(p => p.id === 'portfolio-destination3');
 
     return (
         <div className="bg-background text-foreground">
+            <section className="relative h-[50vh] bg-background text-foreground flex items-center justify-center">
+                {heroImage && (
+                    <Image
+                        src={heroImage.imageUrl}
+                        alt={heroImage.description}
+                        data-ai-hint={heroImage.imageHint}
+                        fill
+                        className="object-cover object-center"
+                    />
+                )}
+                <div className="absolute inset-0 bg-black/60" />
+                <div className="relative z-10 text-center text-white space-y-4 container">
+                    <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+                        Our Services
+                    </h1>
+                    <p className="mx-auto max-w-[700px] text-lg md:text-xl">
+                        Discover the range of professional photography services we offer.
+                    </p>
+                </div>
+            </section>
+
             <section className="bg-card">
                 <div className="container">
                     <div className="grid lg:grid-cols-2 gap-16 items-center">

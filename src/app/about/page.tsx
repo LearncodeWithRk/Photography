@@ -35,7 +35,6 @@ const featuredProjects = placeholderImages.filter(p => p.id.startsWith('featured
 export default function AboutPage() {
   const aboutImage1 = placeholderImages.find(p => p.id === 'about-photographer-1');
   const aboutImage2 = placeholderImages.find(p => p.id === 'about-photographer-2');
-  const skillset1 = placeholderImages.find(p => p.id === 'skillset-1');
   const skillset2 = placeholderImages.find(p => p.id === 'skillset-2');
   const skillset3 = placeholderImages.find(p => p.id === 'skillset-3');
 
@@ -72,7 +71,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <div className="space-y-2">
                 <span className="text-sm font-bold uppercase tracking-wider text-accent">About Me</span>
-                <h1 className="font-headline text-4xl lg:text-5xl font-bold">Hi! My name is John Doe, I&apos;m a photographer.</h1>
+                <h1 className="font-headline text-4xl lg:text-5xl font-bold">Hi! My name is John Doe, I'm a photographer.</h1>
             </div>
             <div className="space-y-4 text-muted-foreground">
                 <p>Nunc pulvinar sagittis turpis, eleifend ultrices magna pharetra vitae. Vivamus in metus ligula. Cras vitae dolor vel tellus laoreet mattis. Donec quis aliquet lorem, ac dapibus velit.</p>
@@ -87,7 +86,7 @@ export default function AboutPage() {
             <div className="space-y-6">
                 <div className="space-y-2">
                     <span className="text-sm font-bold uppercase tracking-wider text-accent">My Skillset</span>
-                    <h2 className="font-headline text-3xl lg:text-4xl font-bold">I&apos;m very talented. Check what I can do!</h2>
+                    <h2 className="font-headline text-3xl lg:text-4xl font-bold">I'm very talented. Check what I can do!</h2>
                 </div>
                 <div className="grid grid-cols-2 gap-8 pt-4">
                     {skills.map(skill => (
@@ -102,11 +101,6 @@ export default function AboutPage() {
                 </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
-                {skillset1 && (
-                    <div className="col-span-2">
-                        <Image src={skillset1.imageUrl} alt={skillset1.description} data-ai-hint={skillset1.imageHint} width={550} height={367} className="rounded-lg object-cover"/>
-                    </div>
-                )}
                 {skillset2 && (
                     <Image src={skillset2.imageUrl} alt={skillset2.description} data-ai-hint={skillset2.imageHint} width={267} height={178} className="rounded-lg object-cover w-full h-auto"/>
                 )}

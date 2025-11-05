@@ -261,7 +261,7 @@ export const blogPosts: BlogPost[] = [
 export const services: Service[] = [
     {
         icon: 'aperture',
-        title: 'Free Image Service',
+        title: 'Wedding shoot',
         description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
     },
     {

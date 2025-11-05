@@ -41,3 +41,9 @@ export type BlogPost = {
   imageId: string;
   content: string;
 };
+
+export type Service = {
+  icon: string;
+  title: string;
+  description: string;
+};

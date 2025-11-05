@@ -43,6 +43,12 @@
       "imageHint": "camera holding"
     },
     {
+      "id": "expert-photographer",
+      "description": "A photographer holding a camera up to his eye.",
+      "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaG90b2dyYXBoZXIlMjBjYW1lcmF8ZW58MHx8fHwxNzYyMjU1NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer camera"
+    },
+    {
       "id": "featured-1",
       "description": "Father and daughter in a field of flowers.",
       "imageUrl": "https://images.unsplash.com/photo-1588979355313-6711a095465f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzNDE4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",

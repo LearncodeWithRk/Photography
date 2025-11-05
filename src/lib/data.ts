@@ -1,6 +1,6 @@
 import type { ImagePlaceholder } from './placeholder-images';
 import { PlaceHolderImages } from './placeholder-images';
-import type { NavLink, PortfolioImage, Testimonial, ServicePackage, FaqItem, BlogPost } from './types';
+import type { NavLink, PortfolioImage, Testimonial, ServicePackage, FaqItem, BlogPost, Service } from './types';
 
 // The 'as ImagePlaceholder[]' cast is used because the imported JSON data isn't typed.
 export const placeholderImages = PlaceHolderImages as ImagePlaceholder[];
@@ -9,6 +9,7 @@ export const navLinks: NavLink[] = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services' },
+  { href: '/portfolio', label: 'Portfolio' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/testimonials', label: 'Testimonials' },
   { href: '/blog', label: 'Blog' },
@@ -255,4 +256,37 @@ export const blogPosts: BlogPost[] = [
     imageId: 'blog5',
     content: 'Trust your photographer, be present in the moment, and don\'t be afraid to show emotion. A shot list for family formals can be helpful, but for the rest of the day, just enjoy it!'
   },
+];
+
+export const services: Service[] = [
+    {
+        icon: 'aperture',
+        title: 'Free Image Service',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
+    {
+        icon: 'camera',
+        title: 'Awesome Photography',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
+    {
+        icon: 'image',
+        title: 'Regular Photography',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
+    {
+        icon: 'mountain',
+        title: 'Landscape Photography',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
+    {
+        icon: 'video',
+        title: 'Videography',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
+    {
+        icon: 'film',
+        title: 'Documentary Making',
+        description: 'There are many variations of passages available but the majority have suffered alteration in some form by injected humour or randomised words which don\'t look even slightly believable.',
+    },
 ];

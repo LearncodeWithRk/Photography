@@ -166,7 +166,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="testimonials" className="bg-[#242428]">
+      <section id="testimonials" className="bg-secondary text-secondary-foreground">
         <div className="container px-4 md:px-6 space-y-8">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">What Our Clients Say</h2>

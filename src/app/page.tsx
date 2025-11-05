@@ -48,6 +48,7 @@ const testimonials = allTestimonials.slice(0, 2);
 const portfolioHighlights = placeholderImages.filter(p => p.id.startsWith('portfolio-wedding') || p.id.startsWith('portfolio-engagement')).slice(0, 6);
 
 export default function Home() {
+  const aboutImage = placeholderImages.find(p => p.id === 'about-photographer-2');
   return (
     <div className="flex flex-col min-h-[100dvh]">
       <section className="relative w-full h-[80vh] min-h-[500px] flex items-center justify-center text-center">
@@ -80,28 +81,30 @@ export default function Home() {
       </section>
 
       <section id="about" className="container px-4 md:px-6">
-        <div className="grid gap-10 lg:grid-cols-2 lg:gap-16 items-center">
-          <div className="space-y-4">
-            <Badge variant="outline">About Me</Badge>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-              Hi, I’m Alex.
-            </h2>
-            <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              I&apos;m a passionate photographer with over 10 years of experience in capturing beautiful weddings, intimate moments, and unforgettable events. My style blends creative, candid shots with timeless portraits, ensuring that every photo tells a unique story.
-            </p>
-            <Button asChild>
-              <Link href="/about">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
-            </Button>
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-2 gap-4">
+             <div className="col-span-2">
+                {aboutImage && (
+                    <Image
+                        src={aboutImage.imageUrl}
+                        alt={aboutImage.description}
+                        data-ai-hint={aboutImage.imageHint}
+                        width={550}
+                        height={367}
+                        className="rounded-lg object-cover"
+                    />
+                )}
+             </div>
           </div>
-          <div className="flex justify-center">
-            <Image
-              src={placeholderImages.find(p => p.id === 'about')?.imageUrl || ''}
-              alt={placeholderImages.find(p => p.id === 'about')?.description || ''}
-              data-ai-hint={placeholderImages.find(p => p.id === 'about')?.imageHint}
-              width={500}
-              height={500}
-              className="rounded-full object-cover aspect-square"
-            />
+          <div className="space-y-6">
+            <div className="space-y-2">
+                <span className="text-sm font-bold uppercase tracking-wider text-accent">About Me</span>
+                <h1 className="font-headline text-4xl lg:text-5xl font-bold">Hi! My name is John Doe, I'm a photographer.</h1>
+            </div>
+            <div className="space-y-4 text-muted-foreground">
+                <p>Nunc pulvinar sagittis turpis, eleifend ultrices magna pharetra vitae. Vivamus in metus ligula. Cras vitae dolor vel tellus laoreet mattis. Donec quis aliquet lorem, ac dapibus velit.</p>
+                <p>Mauris accumsan quis purus ut pretium. Suspendisse nunc magna, mollis vel pellentesque quis, consectetur eget neque. Phasellus posuere lacus lacus. Nunc consectetur, nulla at sagittis aliquam, velit diam molestie quam, nec congue orci odio vitae leo. Praesent id purus neque. Integer ultricies, quam vel sagittis dictum, risus felis placerat erat, ac volutpat orci lacus vel velit.</p>
+            </div>
           </div>
         </div>
       </section>

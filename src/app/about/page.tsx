@@ -30,15 +30,6 @@ const skills = [
   },
 ];
 
-const clients = [
-    { name: 'Vant Garde', logoUrl: 'https://picsum.photos/seed/vant/150/50' },
-    { name: 'Fastlane', logoUrl: 'https://picsum.photos/seed/fastlane/150/50' },
-    { name: 'Lily\'s Flowers', logoUrl: 'https://picsum.photos/seed/lily/150/50' },
-    { name: 'Golden', logoUrl: 'https://picsum.photos/seed/golden/150/50' },
-    { name: 'Designlovers', logoUrl: 'https://picsum.photos/seed/design/150/50' },
-    { name: 'Geekheaven', logoUrl: 'https://picsum.photos/seed/geek/150/50' },
-];
-
 const featuredProjects = placeholderImages.filter(p => p.id.startsWith('featured-'));
 
 export default function AboutPage() {
@@ -124,15 +115,6 @@ export default function AboutPage() {
                 )}
             </div>
         </div>
-      </section>
-
-      <section className="container text-center">
-         <span className="text-sm font-bold uppercase tracking-wider text-accent">I Was Working With</span>
-         <div className="flex flex-wrap justify-center items-center gap-8 lg:gap-12 mt-8">
-            {clients.map(client => (
-                <Image key={client.name} src={client.logoUrl} alt={client.name} width={100} height={30} className="grayscale brightness-200 invert contrast-200 object-contain" />
-            ))}
-         </div>
       </section>
 
       <section className="container">

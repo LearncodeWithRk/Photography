@@ -6,7 +6,6 @@ import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
-import { use } from 'react';
 
 type BlogPostPageProps = {
   params: {
@@ -35,7 +34,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
   }
 
   return {
-    title: `${post.title} | Moment Lens Blog`,
+    title: `${post.title} | photography Blog`,
     description: post.description,
   };
 }
@@ -45,7 +44,7 @@ const getPost = (slug: string): BlogPost | undefined => {
 };
 
 export default function BlogPostPage({ params }: BlogPostPageProps) {
-  const { slug } = use(Promise.resolve(params));
+  const { slug } = params;
   const post = getPost(slug);
 
   if (!post) {

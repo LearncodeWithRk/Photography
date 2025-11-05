@@ -5,8 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Testimonials | Moment Lens',
-  description: 'Read what our happy clients have to say about their experience with Moment Lens photography.',
+  title: 'Testimonials | photography',
+  description: 'Read what our happy clients have to say about their experience with photography photography.',
 };
 
 export default function TestimonialsPage() {

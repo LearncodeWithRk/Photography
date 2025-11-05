@@ -6,7 +6,7 @@ import Header from '@/components/header';
 import Footer from '@/components/footer';
 
 export const metadata: Metadata = {
-  title: 'Moment Lens',
+  title: 'photography',
   description: 'Creative Wedding & Event Photography to Make Your Special Day Unforgettable.',
 };
 

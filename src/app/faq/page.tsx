@@ -9,7 +9,7 @@ import {
 import { faqs, placeholderImages } from '@/lib/data';
 
 export const metadata = {
-  title: 'FAQs | Moment Lens',
+  title: 'FAQs | photography',
   description: 'Find answers to common questions about our wedding and event photography services.',
 };
 

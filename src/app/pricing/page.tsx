@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
 import { placeholderImages } from '@/lib/data';
 
 export const metadata = {
-  title: 'Pricing | Moment Lens',
+  title: 'Pricing | photography',
   description: 'Find the perfect photography package for your wedding or event. We offer packages designed to suit all budgets and styles.',
 };
 

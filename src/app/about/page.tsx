@@ -3,8 +3,8 @@ import { placeholderImages } from '@/lib/data';
 import { Camera, Mountain, Briefcase, Heart } from 'lucide-react';
 
 export const metadata = {
-  title: 'About | Moment Lens',
-  description: 'Learn more about the photographer behind Moment Lens, their style, and their passion for capturing unforgettable moments.',
+  title: 'About | photography',
+  description: 'Learn more about the photographer behind photography, their style, and their passion for capturing unforgettable moments.',
 };
 
 const skills = [
@@ -53,7 +53,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 text-center text-white space-y-4 container">
           <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-            About Moment Lens
+            About photography
           </h1>
           <p className="mx-auto max-w-[700px] text-lg md:text-xl">
             Discover the passion and expertise behind every photo we capture.

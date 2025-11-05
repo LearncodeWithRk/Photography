@@ -5,7 +5,7 @@ import { blogPosts, placeholderImages } from '@/lib/data';
 import { ArrowRight } from 'lucide-react';
 
 export const metadata = {
-  title: 'Blog | Moment Lens',
+  title: 'Blog | photography',
   description: 'Explore our latest blog posts with tips on wedding planning, photography advice, and behind-the-scenes stories.',
 };
 

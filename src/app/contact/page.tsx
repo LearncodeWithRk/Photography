@@ -6,8 +6,8 @@ import Image from 'next/image';
 import { placeholderImages } from '@/lib/data';
 
 export const metadata = {
-  title: 'Contact | Moment Lens',
-  description: 'Get in touch with Moment Lens to discuss your wedding or event photography needs.',
+  title: 'Contact | photography',
+  description: 'Get in touch with photography to discuss your wedding or event photography needs.',
 };
 
 const PinterestIcon = (props: React.SVGProps<SVGSVGElement>) => (

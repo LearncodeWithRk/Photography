@@ -33,7 +33,6 @@ const skills = [
 const featuredProjects = placeholderImages.filter(p => p.id.startsWith('featured-'));
 
 export default function AboutPage() {
-  const aboutImage1 = placeholderImages.find(p => p.id === 'about-photographer-1');
   const aboutImage2 = placeholderImages.find(p => p.id === 'about-photographer-2');
   const skillset2 = placeholderImages.find(p => p.id === 'skillset-2');
   const skillset3 = placeholderImages.find(p => p.id === 'skillset-3');
@@ -43,18 +42,6 @@ export default function AboutPage() {
       <section className="container">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="grid grid-cols-2 gap-4">
-             <div className="col-span-2">
-                {aboutImage1 && (
-                    <Image
-                        src={aboutImage1.imageUrl}
-                        alt={aboutImage1.description}
-                        data-ai-hint={aboutImage1.imageHint}
-                        width={550}
-                        height={367}
-                        className="rounded-lg object-cover"
-                    />
-                )}
-             </div>
              <div className="col-span-2">
                 {aboutImage2 && (
                     <Image

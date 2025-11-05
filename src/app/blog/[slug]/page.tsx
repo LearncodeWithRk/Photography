@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
+import { use } from 'react';
 
 type BlogPostPageProps = {
   params: {
@@ -14,9 +15,14 @@ type BlogPostPageProps = {
 };
 
 export async function generateStaticParams() {
-  return blogPosts.map((post) => ({
-    slug: post.slug,
-  }));
+  // Directly returning the array of objects to avoid enumeration issues.
+  return [
+    { slug: 'how-to-choose-the-perfect-wedding-photographer' },
+    { slug: 'top-wedding-photography-trends-in-2024' },
+    { slug: 'planning-the-perfect-wedding-timeline' },
+    { slug: 'the-best-locations-for-engagement-photos' },
+    { slug: 'how-to-make-the-most-of-your-wedding-day-photos' },
+  ];
 }
 
 export async function generateMetadata({ params }: BlogPostPageProps) {
@@ -39,7 +45,8 @@ const getPost = (slug: string): BlogPost | undefined => {
 };
 
 export default function BlogPostPage({ params }: BlogPostPageProps) {
-  const post = getPost(params.slug);
+  const { slug } = use(Promise.resolve(params));
+  const post = getPost(slug);
 
   if (!post) {
     notFound();

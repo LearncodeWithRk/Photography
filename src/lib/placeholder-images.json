@@ -13,6 +13,60 @@
       "imageHint": "photographer portrait"
     },
     {
+      "id": "about-photographer-1",
+      "description": "Photographer holding a camera up to his eye.",
+      "imageUrl": "https://images.unsplash.com/photo-1711473726143-b26145e55772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwaG90b2dyYXBoZXIlMjBjYW1lcmF8ZW58MHx8fHwxNzYyMjU1NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer camera"
+    },
+    {
+      "id": "about-photographer-2",
+      "description": "Photographer on a tripod on a rocky shoreline.",
+      "imageUrl": "https://images.unsplash.com/photo-1676288210493-7daa8b69aada?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwaG90b2dyYXBoZXIlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYyMzQyMjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer landscape"
+    },
+    {
+      "id": "skillset-1",
+      "description": "A professional photography studio setup with lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaG90b2dyYXBoeSUyMHN0dWRpb3xlbnwwfHx8fDE3NjIzNDIyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photography studio"
+    },
+    {
+      "id": "skillset-2",
+      "description": "A photographer crouching on a city street to get a low-angle shot.",
+      "imageUrl": "https://images.unsplash.com/photo-1664700648011-d29014eca722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaG90b2dyYXBoZXIlMjBzdHJlZXR8ZW58MHx8fHwxNzYyMzQyMjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer street"
+    },
+    {
+      "id": "skillset-3",
+      "description": "A close-up of a person holding a professional camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1713890309821-3e8a5a4bb7e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW1lcmElMjBob2xkaW5nfGVufDB8fHx8MTc2MjM0MjIxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera holding"
+    },
+    {
+      "id": "featured-1",
+      "description": "Father and daughter in a field of flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1588979355313-6711a095465f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW1pbHklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzNDE4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family portrait"
+    },
+    {
+      "id": "featured-2",
+      "description": "Slot canyon with orange and red rock walls.",
+      "imageUrl": "https://images.unsplash.com/photo-1706387631343-79e1a2ec3fdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW55b24lMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYyMjc4MzQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canyon landscape"
+    },
+    {
+      "id": "featured-3",
+      "description": "Horseshoe Bend on the Colorado River.",
+      "imageUrl": "https://images.unsplash.com/photo-1714918721784-ecebb9d07a5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyaXZlciUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjIyNzI0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "river landscape"
+    },
+    {
+      "id": "featured-4",
+      "description": "Looking down a wooden pier out into the ocean.",
+      "imageUrl": "https://images.unsplash.com/photo-1680335607582-c8ec880a4e43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaWVyJTIwb2NlYW58ZW58MHx8fHwxNzYyMzQyMjExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pier ocean"
+    },
+    {
       "id": "pricing-hero",
       "description": "Photographer holding a camera.",
       "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",

@@ -166,7 +166,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="testimonials" className="bg-background">
+      <section id="testimonials" className="bg-[#242428]">
         <div className="container px-4 md:px-6 space-y-8">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">What Our Clients Say</h2>
@@ -178,7 +178,7 @@ export default function Home() {
             {testimonials.map((testimonial) => {
               const avatar = placeholderImages.find(p => p.id === testimonial.avatarId);
               return (
-                <Card key={testimonial.name}>
+                <Card key={testimonial.name} className="bg-background/80 border-border/50">
                   <CardContent className="p-6">
                     <blockquote className="text-lg italic leading-relaxed">&quot;{testimonial.quote}&quot;</blockquote>
                   </CardContent>

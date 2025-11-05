@@ -197,7 +197,7 @@ export default function Home() {
             })}
           </div>
           <div className="text-center">
-             <Button asChild>
+             <Button asChild variant="accent">
                 <Link href="/testimonials">Read More Testimonials</Link>
               </Button>
           </div>

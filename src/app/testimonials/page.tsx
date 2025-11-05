@@ -1,6 +1,8 @@
 import { Card, CardContent, CardFooter } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { testimonials, placeholderImages } from '@/lib/data';
+import Image from 'next/image';
+import Link from 'next/link';
 
 export const metadata = {
   title: 'Testimonials | Moment Lens',
@@ -8,14 +10,26 @@ export const metadata = {
 };
 
 export default function TestimonialsPage() {
+  const heroImage = placeholderImages.find(p => p.id === 'portfolio-wedding2');
+
   return (
     <>
-      <section className="bg-muted">
-        <div className="container px-4 md:px-6 py-12 text-center">
+      <section className="relative h-[50vh] bg-background text-foreground flex items-center justify-center">
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                data-ai-hint={heroImage.imageHint}
+                fill
+                className="object-cover object-center"
+            />
+        )}
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="relative z-10 text-center text-white space-y-2">
           <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
             What Our Clients Say
           </h1>
-          <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-4">
+          <p className="mx-auto max-w-[700px] text-lg md:text-xl mt-4">
             We love making our clients happy with our photography and service!
           </p>
         </div>

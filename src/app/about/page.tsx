@@ -33,12 +33,34 @@ const skills = [
 const featuredProjects = placeholderImages.filter(p => p.id.startsWith('featured-'));
 
 export default function AboutPage() {
+  const heroImage = placeholderImages.find(p => p.id === 'about-photographer-1');
   const aboutImage2 = placeholderImages.find(p => p.id === 'about-photographer-2');
   const skillset2 = placeholderImages.find(p => p.id === 'skillset-2');
   const skillset3 = placeholderImages.find(p => p.id === 'skillset-3');
 
   return (
     <div className="bg-background text-foreground">
+      <section className="relative h-[50vh] bg-background text-foreground flex items-center justify-center">
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                data-ai-hint={heroImage.imageHint}
+                fill
+                className="object-cover object-center"
+            />
+        )}
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="relative z-10 text-center text-white space-y-4 container">
+          <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
+            About Moment Lens
+          </h1>
+          <p className="mx-auto max-w-[700px] text-lg md:text-xl">
+            Discover the passion and expertise behind every photo we capture.
+          </p>
+        </div>
+      </section>
+
       <section className="container">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="grid grid-cols-2 gap-4">

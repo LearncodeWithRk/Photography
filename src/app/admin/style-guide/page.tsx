@@ -1,8 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { suggestPortfolioCategories } from '@/ai/flows/ai-suggest-portfolio-categories';
-import { portfolio } from '@/lib/data';
+import { getCategorySuggestions } from '@/app/admin/actions';
 import type { SuggestPortfolioCategoriesOutput } from '@/ai/flows/ai-suggest-portfolio-categories';
 
 import { Button } from '@/components/ui/button';
@@ -12,39 +11,7 @@ import Image from 'next/image';
 import { Spinner } from '@/components/ui/spinner';
 import { Badge } from '@/components/ui/badge';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { FileUp, Sparkles } from 'lucide-react';
-
-async function imageToDataUri(url: string): Promise<string> {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`Failed to fetch image: ${response.statusText}`);
-  const blob = await response.blob();
-  const buffer = await blob.arrayBuffer();
-  const base64 = Buffer.from(buffer).toString('base64');
-  return `data:${blob.type};base64,${base64}`;
-}
-
-async function getCategorySuggestions(photoDataUri: string): Promise<SuggestPortfolioCategoriesOutput> {
-  'use server';
-  
-  const uniqueCategories = [...new Set(portfolio.map(p => p.category))];
-  const portfolioExamples = await Promise.all(
-    uniqueCategories.map(async (category) => {
-      const image = portfolio.find(p => p.category === category);
-      if (!image) {
-        // This should not happen if data is consistent
-        throw new Error(`No example found for category: ${category}`);
-      }
-      const exampleDataUri = await imageToDataUri(image.imageUrl);
-      return { category, exampleDataUri };
-    })
-  );
-
-  const result = await suggestPortfolioCategories({
-    photoDataUri,
-    portfolioExamples,
-  });
-  return result;
-}
+import { Sparkles } from 'lucide-react';
 
 export default function StyleGuidePage() {
   const [file, setFile] = useState<File | null>(null);

@@ -154,34 +154,23 @@ export const testimonials: Testimonial[] = [
 
 export const packages: ServicePackage[] = [
   {
-    name: 'Basic',
-    price: 'Starting at $2,000',
-    features: ['4 Hours Coverage', 'Ceremony & Reception', '200+ Edited Photos', 'Online Gallery'],
+    name: 'Base',
+    price: '$550',
+    description: 'Ideal for simple shoots, offering essential services at great value.',
+    features: ['Affordable pricing', 'Experienced photographers', 'High-quality digital images', 'Quick photo delivery'],
   },
   {
-    name: 'Premium',
-    price: 'Starting at $3,500',
-    features: [
-      '8 Hours Coverage',
-      'Full Day Moments',
-      '400+ Edited Photos',
-      'Engagement Shoot',
-      'Luxury Album',
-      '1-Min Highlight Video',
-    ],
+    name: 'Standard',
+    price: '$750',
+    description: 'Comprehensive coverage with enhanced features for special moments.',
+    features: ['Base package benefits', 'Extended event coverage', 'Customized photo editing', 'Dedicated photographer service', 'High-resolution images'],
     popular: true,
   },
   {
-    name: 'Luxury',
-    price: 'Starting at $5,000',
-    features: [
-      '10 Hours Coverage',
-      'Second Photographer',
-      '600+ Edited Photos',
-      'Premium Engagement Shoot',
-      'Heirloom Album & Prints',
-      '3-Min Cinematic Film',
-    ],
+    name: 'Premium',
+    price: '$950',
+    description: 'Full-service photography for unforgettable experiences, including edits.',
+    features: ['Standard package benefits', 'Full-day event coverage', 'Personalized consultation', 'Professional prints included', 'Extra photographers available', 'Priority scheduling'],
   },
 ];
 

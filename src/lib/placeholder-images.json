@@ -13,6 +13,12 @@
       "imageHint": "photographer portrait"
     },
     {
+      "id": "pricing-hero",
+      "description": "Photographer holding a camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "photographer camera"
+    },
+    {
       "id": "portfolio-wedding1",
       "description": "Wedding ceremony moment.",
       "imageUrl": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwY2VyZW1vbnl8ZW58MHx8fHwxNzYyMjY0Nzk3fDA&ixlib=rb-4.1.0&q=80&w=1080",

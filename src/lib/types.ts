@@ -23,6 +23,7 @@ export type Testimonial = {
 export type ServicePackage = {
   name: string;
   price: string;
+  description?: string;
   features: string[];
   popular?: boolean;
 };

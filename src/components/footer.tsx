@@ -21,7 +21,7 @@ const PinterestIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 const Footer = () => {
   return (
-    <footer className="bg-muted">
+    <footer className="bg-[#18181b]">
       <div className="container py-8 px-4 md:px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <Logo />

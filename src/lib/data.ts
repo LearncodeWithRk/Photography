@@ -77,56 +77,56 @@ export const portfolio: PortfolioImage[] = [
   },
   {
     id: 'portfolio-event1',
-    category: 'events',
+    category: 'corporate',
     title: 'Tech Conference 2024',
     location: 'San Francisco, USA',
     ...placeholderImages.find(p => p.id === 'portfolio-event1')!
   },
   {
     id: 'portfolio-event2',
-    category: 'events',
+    category: 'corporate',
     title: 'Elegant Gala',
     location: 'Vienna, Austria',
     ...placeholderImages.find(p => p.id === 'portfolio-event2')!
   },
   {
     id: 'portfolio-event3',
-    category: 'events',
+    category: 'corporate',
     title: 'Milestone Birthday',
     location: 'London, UK',
     ...placeholderImages.find(p => p.id === 'portfolio-event3')!
   },
   {
     id: 'portfolio-event4',
-    category: 'events',
+    category: 'corporate',
     title: 'Product Launch',
     location: 'Tokyo, Japan',
     ...placeholderImages.find(p => p.id === 'portfolio-event4')!
   },
   {
     id: 'portfolio-destination1',
-    category: 'destination',
+    category: 'business',
     title: 'Santorini Elopement',
     location: 'Santorini, Greece',
     ...placeholderImages.find(p => p.id === 'portfolio-destination1')!
   },
   {
     id: 'portfolio-destination2',
-    category: 'destination',
+    category: 'business',
     title: 'Scottish Highlands Wedding',
     location: 'Isle of Skye, Scotland',
     ...placeholderImages.find(p => p.id === 'portfolio-destination2')!
   },
   {
     id: 'portfolio-destination3',
-    category: 'destination',
+    category: 'business',
     title: 'Moroccan Dream',
     location: 'Marrakech, Morocco',
     ...placeholderImages.find(p => p.id === 'portfolio-destination3')!
   },
   {
     id: 'portfolio-destination4',
-    category: 'destination',
+    category: 'business',
     title: 'Jungle Nuptials',
     location: 'Tulum, Mexico',
     ...placeholderImages.find(p => p.id === 'portfolio-destination4')!

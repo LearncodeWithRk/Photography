@@ -19,7 +19,7 @@ import { cn } from '@/lib/utils';
 export default function PortfolioPage() {
   const [filter, setFilter] = useState<PortfolioImage['category'] | 'all'>('all');
 
-  const categories: (PortfolioImage['category'] | 'all')[] = ['all', 'weddings', 'engagements', 'events', 'destination'];
+  const categories: (PortfolioImage['category'] | 'all')[] = ['all', 'weddings', 'engagements', 'corporate', 'business'];
 
   const filteredImages = portfolio.filter(image => filter === 'all' || image.category === filter);
 
@@ -47,11 +47,7 @@ export default function PortfolioPage() {
                   onClick={() => setFilter(category)}
                   className="capitalize rounded-md px-4 py-2 text-sm font-medium transition-colors"
                 >
-                  {category === 'weddings' ? 'Wedding' : 
-                   category === 'engagements' ? 'Engagement' :
-                   category === 'events' ? 'Corporate' :
-                   category === 'destination' ? 'Business' : 
-                   'All'}
+                  {category}
                 </Button>
               ))}
             </div>

@@ -8,7 +8,7 @@ export type PortfolioImage = {
   description: string;
   imageUrl: string;
   imageHint: string;
-  category: 'weddings' | 'engagements' | 'events' | 'destination';
+  category: 'weddings' | 'engagements' | 'corporate' | 'business';
   title: string;
   location: string;
 };

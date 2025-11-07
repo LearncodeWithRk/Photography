@@ -32,9 +32,6 @@ const Header = () => {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end gap-4">
-          <Button asChild className="hidden md:inline-flex" variant="accent">
-            <Link href="/contact">Book Now</Link>
-          </Button>
           <MobileNav />
         </div>
       </div>

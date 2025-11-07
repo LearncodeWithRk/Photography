@@ -74,7 +74,7 @@ export default function PricingPage() {
         <div className="container px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
             {packages.map((pkg) => {
-                const whatsappLink = `https://api.whatsapp.com/send?phone=919599695872&text=${encodeURIComponent(`I'm interested in the ${pkg.name} package.`)}`;
+                const whatsappLink = `https://api.whatsapp.com/send?phone=919599695872&text=${encodeURIComponent(`I'm interested in the ${pkg.name} package for ${pkg.price}.`)}`;
                 return (
                     <div key={pkg.name} className={cn('flex flex-col rounded-lg overflow-hidden border', pkg.popular ? 'border-accent' : 'border-card')}>
                         <div className={cn('p-8', pkg.popular ? 'bg-accent text-accent-foreground' : 'bg-card')}>

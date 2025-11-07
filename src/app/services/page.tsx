@@ -116,6 +116,7 @@ export default function ServicesPage() {
                                 video: Video,
                                 film: Film,
                             }[service.icon] || Aperture;
+                            const whatsappLink = `https://api.whatsapp.com/send?phone=919599695872&text=${encodeURIComponent(`I'm interested in the ${service.title} service.`)}`;
                             return (
                                 <Card key={index} className="bg-card text-card-foreground p-6 text-left relative overflow-hidden group">
                                      <div className="absolute bottom-0 right-0 w-24 h-24 bg-accent/10 rounded-tl-full transition-transform duration-500 transform group-hover:scale-[8]"></div>
@@ -130,7 +131,7 @@ export default function ServicesPage() {
                                                 <Link href="/contact" >Learn More</Link>
                                             </Button>
                                             <Button asChild className="flex-1" variant="accent">
-                                                <Link href="https://api.whatsapp.com/send?phone=919599695872" target="_blank" rel="noopener noreferrer">
+                                                <Link href={whatsappLink} target="_blank" rel="noopener noreferrer">
                                                     <WhatsAppIcon className="mr-2 h-5 w-5" /> Book on WhatsApp
                                                 </Link>
                                             </Button>

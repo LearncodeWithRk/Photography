@@ -14,14 +14,9 @@ type BlogPostPageProps = {
 };
 
 export async function generateStaticParams() {
-  // Directly returning the array of objects to avoid enumeration issues.
-  return [
-    { slug: 'how-to-choose-the-perfect-wedding-photographer' },
-    { slug: 'top-wedding-photography-trends-in-2024' },
-    { slug: 'planning-the-perfect-wedding-timeline' },
-    { slug: 'the-best-locations-for-engagement-photos' },
-    { slug: 'how-to-make-the-most-of-your-wedding-day-photos' },
-  ];
+  return blogPosts.map((post) => ({
+    slug: post.slug,
+  }));
 }
 
 export async function generateMetadata({ params }: BlogPostPageProps) {

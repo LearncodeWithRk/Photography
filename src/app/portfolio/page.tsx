@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { portfolio, placeholderImages } from '@/lib/data';
+import { portfolio } from '@/lib/data';
 import type { PortfolioImage } from '@/lib/types';
 import {
   Dialog,
@@ -12,10 +12,12 @@ import {
   DialogTitle,
   DialogTrigger,
 } from '@/components/ui/dialog';
-import { MapPin, Plus } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import Link from 'next/link';
+import { placeholderImages } from '@/lib/data';
+
 
 export default function PortfolioPage() {
   const [filter, setFilter] = useState<PortfolioImage['category'] | 'all'>('all');
@@ -31,7 +33,7 @@ export default function PortfolioPage() {
     ...filteredImages.slice(3, 5), // Two standard images
     ...filteredImages.slice(5, 6), // Tall image
     ...filteredImages.slice(6, 9)  // Three standard images
-  ];
+  ].filter(Boolean); // Ensure no undefined images are in the array
 
   return (
     <>
@@ -79,6 +81,7 @@ export default function PortfolioPage() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-fr gap-4">
               {masonryImages.map((image, index) => {
+                  if (!image) return null;
                   const isTall = index === 0 || index === 5;
                   return (
                     <Dialog key={`${image.id}-${index}`}>
